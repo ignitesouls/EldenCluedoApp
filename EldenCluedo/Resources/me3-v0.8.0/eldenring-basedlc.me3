@@ -1,0 +1,17 @@
+profileVersion = "v1"
+
+[[supports]]
+game = "eldenring"
+
+[[package]]
+id = "athena-randomizer-basedlc"
+path = "basedlc"
+
+[[natives]]
+path = 'StutterFix/DINPUT8.DLL'
+
+[[natives]]
+path = 'Menu/MenuInputDelayFix.dll'
+
+[[natives]]
+path = 'RandomizerHelper/RandomizerHelper.dll'
